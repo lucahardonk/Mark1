@@ -1,0 +1,17 @@
+*Pick And Place List
+*Company=
+*Author=
+*eMail=
+*
+*Project=ethrenet_extender
+*Date=15:22:16
+*CreatedBy=Fritzing 0.9.10b.2022-05-14.CD-1801-0-29c2cede
+*
+*
+*Coordinates in mm, always center of component
+*Origin 0/0=Lower left corner of PCB
+*Rotation in degree (0-360, math. pos.)
+*
+*No;Value;Package;X;Y;Rotation;Side;Name
+1;;rj45-8;14.3524;-28.3811;180;Bottom;U2
+2;;rj45-8;14.3524;-9.98112;0;Bottom;U1
