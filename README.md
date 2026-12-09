@@ -12,7 +12,7 @@ My first attempt at building a humanoid robot, starting from the arm: a 3D-print
 
 ## 📚 Contents
 
-- [Purpose](#purpose)
+- [Project Description](#project-description)
 - [How it works](#operation)
 - [Technology and engineering decisions](#technology)
 - [Project structure](#structure)
@@ -23,7 +23,7 @@ My first attempt at building a humanoid robot, starting from the arm: a 3D-print
 - [Authors and contributions](#authors)
 - [Future work](#future)
 
-<a id="purpose"></a>
+<a id="project-description"></a>
 ## 🎯 Project Description
 
 My long-term goal is humanoid robotics, and Mark1 was my first real step towards it. I chose to start with a single arm because it holds most of the hard problems on a smaller scale:
